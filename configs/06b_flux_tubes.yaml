@@ -1,0 +1,34 @@
+# Experiment 06B — 3D Interacting Magnetic Flux Tube Reconnection (Coupled Resistive MHD)
+# Literature basis: Linton, Dahlburg & Antiochos (2001, ApJ 553:905),
+# Del Sordo, Candelaresi & Brandenburg (2010, PRE 81:036401).
+domain:
+  lengths: [6.283185307179586, 6.283185307179586, 6.283185307179586]
+
+physics:
+  nu: 0.0025
+  eta: 0.0025
+
+ic:
+  R: 1.05
+  a: 0.24
+  flux: 2.8
+  stagnation_amp: 0.20
+
+numerics:
+  cfl: 0.4
+
+presets:
+  preview:
+    shape: [128, 128, 128]
+    dtype: float64
+    t_end: 5.5
+    n_frames: 100
+    dt_max: 0.02
+    vti_downscale: 1
+  production:
+    shape: [256, 256, 256]
+    dtype: float64
+    t_end: 7.0
+    n_frames: 360
+    dt_max: 0.012
+    vti_downscale: 2

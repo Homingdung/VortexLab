@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vortexlab"
+version = "0.1.0"
+description = "GPU-accelerated 3D Fourier pseudo-spectral Navier-Stokes & resistive MHD solver and scientific visualization suite"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "scipy",
+    "pyvista",
+    "vtk",
+    "h5py",
+    "pyyaml",
+    "imageio",
+    "imageio-ffmpeg",
+    "matplotlib",
+]
+
+[tool.setuptools.packages.find]
+include = ["vortexlab*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

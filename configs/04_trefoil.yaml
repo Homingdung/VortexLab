@@ -1,0 +1,33 @@
+# Experiment 04 — Trefoil Vortex Knot
+# Literature basis: Kleckner & Irvine (2013, Nature Physics 9:253),
+# Scheeler et al. (2014, PNAS 111:15350), Kerr (2018, JFM 839:R2).
+domain:
+  lengths: [6.283185307179586, 6.283185307179586, 6.283185307179586]
+
+physics:
+  nu: 0.002
+
+ic:
+  scale: 0.58
+  a: 0.22
+  Gamma: 3.0
+  n_pts: 512
+
+numerics:
+  cfl: 0.45
+
+presets:
+  preview:
+    shape: [128, 128, 128]
+    dtype: float64
+    t_end: 6.0
+    n_frames: 100
+    dt_max: 0.02
+    vti_downscale: 1
+  production:
+    shape: [256, 256, 256]
+    dtype: float64
+    t_end: 7.0
+    n_frames: 360
+    dt_max: 0.012
+    vti_downscale: 2

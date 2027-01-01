@@ -1,0 +1,25 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Large simulation outputs (checkpoints, VTI volumes, rendered MP4s)
+outputs/
+*.vti
+*.vtk
+*.h5
+*.hdf5
+*.mp4
+*.mov
+
+# OS / IDE artifacts
+.DS_Store
+.vscode/
+.idea/
+*.swp

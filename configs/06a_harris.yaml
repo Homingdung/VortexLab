@@ -1,0 +1,33 @@
+# Experiment 06A — Periodic Double Harris Current Sheet (2.5D Validation Benchmark)
+# Literature basis: Birn et al. (2001, JGR GEM Challenge), Del Zanna et al. (2016).
+domain:
+  lengths: [12.566370614359172, 6.283185307179586, 1.5707963267948966]
+
+physics:
+  nu: 0.003
+  eta: 0.003
+
+ic:
+  B0: 1.0
+  sheet_width: 0.24
+  psi_pert: 0.06
+  guide_field: 0.2
+
+numerics:
+  cfl: 0.4
+
+presets:
+  preview:
+    shape: [128, 64, 16]
+    dtype: float64
+    t_end: 14.0
+    n_frames: 80
+    dt_max: 0.025
+    vti_downscale: 1
+  production:
+    shape: [256, 128, 16]
+    dtype: float64
+    t_end: 18.0
+    n_frames: 180
+    dt_max: 0.015
+    vti_downscale: 1

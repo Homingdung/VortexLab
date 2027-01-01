@@ -1,0 +1,36 @@
+# Experiment 02 — Coaxial Leapfrogging Vortex Rings
+# Literature basis: Yamada & Matsui (1978, Phys. Fluids 21:292), Lim (1997),
+# Cheng, Lou & Lim (2015, Phys. Fluids 27:083602).
+# Re_Gamma = Gamma / nu = 4.0 / 0.002 = 2000 (clean multi-cycle leapfrogging regime).
+domain:
+  lengths: [16.0, 8.0, 8.0]
+
+physics:
+  nu: 0.001
+  kappa: 0.001
+
+ic:
+  R: 1.0
+  a: 0.16
+  Gamma: 4.0
+  separation: 1.15
+  x_start: 2.0
+
+numerics:
+  cfl: 0.45
+
+presets:
+  preview:
+    shape: [128, 64, 64]
+    dtype: float64
+    t_end: 8.0
+    n_frames: 80
+    dt_max: 0.02
+    vti_downscale: 1
+  production:
+    shape: [256, 128, 128]
+    dtype: float64
+    t_end: 9.0
+    n_frames: 300
+    dt_max: 0.012
+    vti_downscale: 2
