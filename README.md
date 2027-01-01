@@ -10,7 +10,7 @@
 [![Tests](https://img.shields.io/badge/Validation-9%2F9%20Passed-2EA043)](docs/VALIDATION_REPORT.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-*Structure-preserving numerical experiments in three-dimensional vortex dynamics, topological fluid mechanics, and magnetic reconnection.*
+*Structure-preserving numerical experiments in three-dimensional vortex dynamics, topological fluid dynamics and MHD.*
 
 </div>
 
